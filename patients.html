@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patients - Hospital Management System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f7fb;
+    }
+    /* Navigation Bar */
+    nav {
+      background-color: #0066cc;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* Page Content */
+    .container {
+      width: 80%;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #0066cc;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+    label {
+      font-weight: bold;
+    }
+    input, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 100%;
+    }
+    .btn {
+      grid-column: span 2;
+      background: #0066cc;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #004080;
+    }
+
+    /* Patient Records */
+    .records {
+      margin-top: 40px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background: #0066cc;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">🏥 HMS</div>
+    <ul>
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="patients.html">Patients</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="appointments.html">Appointments</a></li>
+      <li><a href="billing.html">Billing</a></li>
+      <li><a href="reports.html">Reports</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h1>Patient Registration</h1>
+    <form>
+      <div>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter patient name">
+      </div>
+      <div>
+        <label>Age</label>
+        <input type="number" placeholder="Enter age">
+      </div>
+      <div>
+        <label>Gender</label>
+        <select>
+          <option>Select</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div>
+        <label>Phone</label>
+        <input type="tel" placeholder="Enter phone number">
+      </div>
+      <div>
+        <label>Address</label>
+        <input type="text" placeholder="Enter address">
+      </div>
+      <div>
+        <label>Disease / Symptoms</label>
+        <input type="text" placeholder="Enter symptoms">
+      </div>
+      <button type="submit" class="btn">Register Patient</button>
+    </form>
+
+    <!-- Patient Records -->
+    <div class="records">
+      <h1>Patient Records</h1>
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Gender</th>
+          <th>Disease</th>
+          <th>Contact</th>
+        </tr>
+        <tr>
+          <td>001</td>
+          <td>Ramesh Kumar</td>
+          <td>45</td>
+          <td>Male</td>
+          <td>Fever</td>
+          <td>9876543210</td>
+        </tr>
+        <tr>
+          <td>002</td>
+          <td>Anita Sharma</td>
+          <td>32</td>
+          <td>Female</td>
+          <td>Cough & Cold</td>
+          <td>9123456789</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>

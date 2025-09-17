@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointments - Hospital Management System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f7fb;
+    }
+    /* Navigation Bar */
+    nav {
+      background-color: #0066cc;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* Page Content */
+    .container {
+      width: 80%;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #0066cc;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+    label {
+      font-weight: bold;
+    }
+    input, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 100%;
+    }
+    .btn {
+      grid-column: span 2;
+      background: #0066cc;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #004080;
+    }
+
+    /* Appointment Records */
+    .records {
+      margin-top: 40px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background: #0066cc;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">🏥 HMS</div>
+    <ul>
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="patients.html">Patients</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="appointments.html">Appointments</a></li>
+      <li><a href="billing.html">Billing</a></li>
+      <li><a href="reports.html">Reports</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h1>Book an Appointment</h1>
+    <form>
+      <div>
+        <label>Patient Name</label>
+        <input type="text" placeholder="Enter patient name">
+      </div>
+      <div>
+        <label>Doctor</label>
+        <select>
+          <option>Select</option>
+          <option>Dr. Suresh Reddy (Cardiology)</option>
+          <option>Dr. Priya Sharma (Pediatrics)</option>
+          <option>Dr. Manoj Verma (Orthopedics)</option>
+        </select>
+      </div>
+      <div>
+        <label>Date</label>
+        <input type="date">
+      </div>
+      <div>
+        <label>Time</label>
+        <input type="time">
+      </div>
+      <div>
+        <label>Reason / Symptoms</label>
+        <input type="text" placeholder="Enter reason for visit">
+      </div>
+      <div>
+        <label>Contact</label>
+        <input type="tel" placeholder="Enter phone number">
+      </div>
+      <button type="submit" class="btn">Book Appointment</button>
+    </form>
+
+    <!-- Appointment Records -->
+    <div class="records">
+      <h1>Upcoming Appointments</h1>
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Patient</th>
+          <th>Doctor</th>
+          <th>Date</th>
+          <th>Time</th>
+          <th>Reason</th>
+          <th>Contact</th>
+        </tr>
+        <tr>
+          <td>A001</td>
+          <td>Ramesh Kumar</td>
+          <td>Dr. Suresh Reddy</td>
+          <td>2025-09-20</td>
+          <td>10:30 AM</td>
+          <td>Chest Pain</td>
+          <td>9876543210</td>
+        </tr>
+        <tr>
+          <td>A002</td>
+          <td>Anita Sharma</td>
+          <td>Dr. Priya Sharma</td>
+          <td>2025-09-21</td>
+          <td>03:00 PM</td>
+          <td>Child Checkup</td>
+          <td>9123456789</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>

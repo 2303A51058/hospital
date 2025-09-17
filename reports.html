@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports - Hospital Management System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+    }
+
+    /* Navbar */
+    nav {
+      background-color: #0066cc;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* Reports Section */
+    .container {
+      padding: 40px;
+    }
+    h2 {
+      color: #0066cc;
+      margin-bottom: 20px;
+    }
+    .report-card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #0066cc;
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #0066cc;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">🏥 HMS</div>
+    <ul>
+      <li><a href="home.html">Dashboard</a></li>
+      <li><a href="patients.html">Patients</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="appointments.html">Appointments</a></li>
+      <li><a href="billing.html">Billing</a></li>
+      <li><a href="reports.html">Reports</a></li>
+    </ul>
+  </nav>
+
+  <!-- Reports Section -->
+  <div class="container">
+    <h2>Hospital Reports</h2>
+
+    <!-- Patient Report -->
+    <div class="report-card">
+      <h3>Patient Report</h3>
+      <table>
+        <tr>
+          <th>Patient ID</th>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Disease</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>P001</td>
+          <td>John Doe</td>
+          <td>45</td>
+          <td>Diabetes</td>
+          <td>Ongoing</td>
+        </tr>
+        <tr>
+          <td>P002</td>
+          <td>Mary Smith</td>
+          <td>32</td>
+          <td>Flu</td>
+          <td>Recovered</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Doctor Performance -->
+    <div class="report-card">
+      <h3>Doctor Performance Report</h3>
+      <table>
+        <tr>
+          <th>Doctor ID</th>
+          <th>Name</th>
+          <th>Specialization</th>
+          <th>Patients Treated</th>
+          <th>Rating</th>
+        </tr>
+        <tr>
+          <td>D001</td>
+          <td>Dr. Alex</td>
+          <td>Cardiology</td>
+          <td>120</td>
+          <td>4.8 ⭐</td>
+        </tr>
+        <tr>
+          <td>D002</td>
+          <td>Dr. Sarah</td>
+          <td>Pediatrics</td>
+          <td>80</td>
+          <td>4.6 ⭐</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Revenue Report -->
+    <div class="report-card">
+      <h3>Revenue Report</h3>
+      <table>
+        <tr>
+          <th>Month</th>
+          <th>Total Patients</th>
+          <th>Total Revenue</th>
+          <th>Expenses</th>
+          <th>Profit</th>
+        </tr>
+        <tr>
+          <td>January</td>
+          <td>300</td>
+          <td>$45,000</td>
+          <td>$20,000</td>
+          <td>$25,000</td>
+        </tr>
+        <tr>
+          <td>February</td>
+          <td>250</td>
+          <td>$38,000</td>
+          <td>$18,000</td>
+          <td>$20,000</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Hospital Management System | All Rights Reserved
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctors - Hospital Management System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f7fb;
+    }
+    /* Navigation Bar */
+    nav {
+      background-color: #0066cc;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    /* Page Content */
+    .container {
+      width: 80%;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #0066cc;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+    label {
+      font-weight: bold;
+    }
+    input, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 100%;
+    }
+    .btn {
+      grid-column: span 2;
+      background: #0066cc;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #004080;
+    }
+
+    /* Doctor Records */
+    .records {
+      margin-top: 40px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background: #0066cc;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">🏥 HMS</div>
+    <ul>
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="patients.html">Patients</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="appointments.html">Appointments</a></li>
+      <li><a href="billing.html">Billing</a></li>
+      <li><a href="reports.html">Reports</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container">
+    <h1>Doctor Registration</h1>
+    <form>
+      <div>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter doctor's name">
+      </div>
+      <div>
+        <label>Specialization</label>
+        <input type="text" placeholder="e.g. Cardiology, Orthopedics">
+      </div>
+      <div>
+        <label>Experience (Years)</label>
+        <input type="number" placeholder="Enter experience">
+      </div>
+      <div>
+        <label>Phone</label>
+        <input type="tel" placeholder="Enter phone number">
+      </div>
+      <div>
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+      </div>
+      <div>
+        <label>Availability</label>
+        <select>
+          <option>Select</option>
+          <option>Morning</option>
+          <option>Afternoon</option>
+          <option>Evening</option>
+        </select>
+      </div>
+      <button type="submit" class="btn">Register Doctor</button>
+    </form>
+
+    <!-- Doctor Records -->
+    <div class="records">
+      <h1>Doctor Records</h1>
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Specialization</th>
+          <th>Experience</th>
+          <th>Contact</th>
+          <th>Availability</th>
+        </tr>
+        <tr>
+          <td>101</td>
+          <td>Dr. Suresh Reddy</td>
+          <td>Cardiology</td>
+          <td>12</td>
+          <td>9876543210</td>
+          <td>Morning</td>
+        </tr>
+        <tr>
+          <td>102</td>
+          <td>Dr. Priya Sharma</td>
+          <td>Pediatrics</td>
+          <td>8</td>
+          <td>9123456789</td>
+          <td>Evening</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>
